@@ -1,0 +1,95 @@
+:root {
+    --panel-surface: #ffffff;
+    --panel-surface-soft: #f8fbff;
+    --panel-border: rgba(148, 163, 184, 0.16);
+    --panel-text: #0f172a;
+    --panel-muted: #475569;
+    --panel-accent: #0f766e;
+    --panel-shadow: 0 28px 90px rgba(15, 23, 42, 0.08);
+}
+
+body.fi-page,
+body.fi-simple-page {
+    background: #f3f7fb !important;
+}
+
+.fi-sidebar {
+    background: rgba(255, 255, 255, 0.94) !important;
+    border-right: 1px solid rgba(148, 163, 184, 0.14);
+    box-shadow: 0 26px 80px rgba(15, 23, 42, 0.06);
+}
+
+.fi-sidebar-header {
+    padding: 1.4rem 1.5rem;
+}
+
+.fi-sidebar-nav a,
+.fi-sidebar-nav button {
+    border-radius: 1rem;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.fi-sidebar-nav a:hover,
+.fi-sidebar-nav a.active,
+.fi-sidebar-nav button:hover {
+    background: rgba(15, 118, 110, 0.08);
+    color: var(--panel-text);
+    transform: translateY(-1px);
+}
+
+.fi-header,
+.fi-simple-header {
+    background: rgba(255, 255, 255, 0.92) !important;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+    box-shadow: 0 14px 42px rgba(15, 23, 42, 0.05);
+}
+
+.fi-header-heading,
+.fi-simple-header-heading {
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+.fi-widget,
+.fi-card,
+.fi-section,
+.fi-form-section {
+    border-radius: 1.5rem !important;
+    background: #ffffff !important;
+    border: 1px solid rgba(148, 163, 184, 0.12) !important;
+    box-shadow: var(--panel-shadow) !important;
+}
+
+.fi-table {
+    border-radius: 1rem !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(148, 163, 184, 0.12) !important;
+    background: #ffffff !important;
+}
+
+.fi-table th,
+.fi-table td {
+    padding: 1rem 1.2rem !important;
+}
+
+.fi-table tr:hover {
+    background: rgba(15, 23, 42, 0.03) !important;
+}
+
+.fi-button,
+.fi-action-button,
+.fi-form-actions button {
+    border-radius: 999px !important;
+    min-height: 44px !important;
+}
+
+.fi-button:hover,
+.fi-action-button:hover {
+    transform: translateY(-1px);
+}
+
+@media (max-width: 980px) {
+    .fi-sidebar {
+        box-shadow: none !important;
+    }
+}
